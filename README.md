@@ -37,4 +37,4 @@ This approach enables structured discussion, transparent change tracking and pre
 
 ## Author
 
-Chris [STR8] — Independent Cardano stake pool operator, Cardano and Midnight Ambassador.
+Chris [STR8] — Independent Cardano stake pool operator, Cardano DRep, Cardano and Midnight Ambassador.
