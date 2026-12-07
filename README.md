@@ -24,6 +24,10 @@ The objective is a fairer staking marketplace with a credible path toward econom
 
 The proposal is intended for on-chain submission following the Dijkstra hard fork, enactment of the corresponding constitutional guardrails and deployment of the updated Guardrails Script, subject to applicable advance-notice requirements.
 
+## Review and contributions
+
+The Markdown versions of both documents are provided to facilitate transparent community review. Constructive feedback, corrections and evidence-supported suggestions are welcome through GitHub Issues and Pull Requests.
+
 ## Author
 
 Chris [STR8] — Independent Cardano stake pool operator, Cardano and Midnight Ambassador.
