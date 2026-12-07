@@ -26,7 +26,14 @@ The proposal is intended for on-chain submission following the Dijkstra hard for
 
 ## Review and contributions
 
-The Markdown versions of both documents are provided to facilitate transparent community review. Constructive feedback, corrections and evidence-supported suggestions are welcome through GitHub Issues and Pull Requests.
+The Markdown versions of both documents are provided to facilitate transparent and collaborative community review.
+
+GitHub is the preferred channel for submitting feedback:
+
+- **GitHub Issues:** Questions, constructive criticism, alternative interpretations and additional evidence.
+- **Pull Requests:** Specific corrections, suggested wording changes and evidence-supported amendments to the documents.
+
+This approach enables structured discussion, transparent change tracking and precise references to individual sections, ensuring that community feedback can be systematically evaluated and incorporated where appropriate.
 
 ## Author
 
