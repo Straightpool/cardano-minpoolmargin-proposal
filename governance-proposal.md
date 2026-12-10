@@ -879,6 +879,10 @@ A YES vote supports a single, indivisible economic reform: `minPoolCost` \= 0 AD
 
 DReps voting NO or ABSTAIN are encouraged to indicate in their voting rationale whether their concerns relate to the proposed 7% minimum margin or to the reform itself. Where the margin level is the concern, stating their preferred value and the reasoning behind it would provide valuable guidance for future governance discussions and potential revisions.
 
+## AI Diligence Statement
+
+In developing this proposal, I collaborated with OpenAI's ChatGPT and xAI's Grok to support research, quantitative modelling, data analysis, visualisation, evaluation of alternative policy scenarios, adversarial review and editorial refinement. All AI-generated and co-created content underwent iterative critical review, source verification and evaluation. The final proposal reflects my understanding, domain expertise and policy judgment. While AI assistance was instrumental in the development process, I retain full responsibility for the content, its accuracy, presentation and recommendations. This disclosure is made in the interest of transparency and to acknowledge the role of AI in the creation of this proposal.
+
 # References
 
 \[1\] PCP-006, *minPoolCost reduction from 170 to 75 ADA*: [Proposal](https://forum.cardano.org/t/pcp-006-minpoolcost-cerkoryn/153833); [unsuccessful governance action](https://adastat.net/governances/75e7882a8ef2bc39517bffbfb654e89f525def5a8364d81e11fc5facafc6dd9b00)
