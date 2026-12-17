@@ -3,15 +3,11 @@
 A Cardano Parameter Change Governance Action proposing the replacement of the compulsory fixed-fee floor with a proportional minimum margin.
 
 ## Proposed parameter changes
-
-<div align="center">
   
 | Protocol parameter | Current value | Proposed value |
 |---|---:|---:|
 | `minPoolCost` | 170 ADA | 0 ADA |
 | `minPoolMargin` | 0% | 7.0% |
-
-</div>
 
 Both parameters are changed together in one indivisible governance action. Operators remain free to register higher margins and voluntary fixed fees. No other protocol parameters are modified.
 
