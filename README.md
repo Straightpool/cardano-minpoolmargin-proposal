@@ -4,12 +4,16 @@ A Cardano Parameter Change Governance Action proposing the replacement of the co
 
 ## Proposed parameter changes
 
+<div align="center">
+  
 | Protocol parameter | Current value | Proposed value |
 |---|---:|---:|
 | `minPoolCost` | 170 ADA | 0 ADA |
 | `minPoolMargin` | 0% | 7.0% |
 
-Both parameters are to be changed together in one indivisible governance action. Operators remain free to register higher margins and voluntary fixed fees. No other protocol parameters are modified.
+</div>
+
+Both parameters are changed together in one indivisible governance action. Operators remain free to register higher margins and voluntary fixed fees. No other protocol parameters are modified.
 
 The objective is a fairer staking marketplace with a credible path toward economic viability for independent stake pool operators before saturation, while balancing delegator rewards, infrastructure diversity and evolving network requirements.
 
@@ -22,7 +26,11 @@ The objective is a fairer staking marketplace with a credible path toward econom
 
 ## Governance process
 
-The proposal is intended for on-chain submission following the Dijkstra hard fork, enactment of the corresponding constitutional guardrails and deployment of the updated Guardrails Script, subject to applicable advance-notice requirements.
+The initial off-chain publication on 17 December 2026 initiates the community consultation and advance-notice period.
+
+The proposal is intended for on-chain submission following the Dijkstra hard fork, enactment of the corresponding constitutional guardrails and deployment of the updated Guardrails Script.
+
+On-chain submission will occur no earlier than 18 epochs (90 days) after initial publication, subject to all applicable governance and advance-notice requirements.
 
 ## Review and contributions
 
@@ -30,10 +38,20 @@ The Markdown versions of both documents are provided to facilitate transparent a
 
 GitHub is the preferred channel for submitting feedback:
 
-- **GitHub Issues:** Questions, constructive criticism, alternative interpretations and additional evidence.
-- **Pull Requests:** Specific corrections, suggested wording changes and evidence-supported amendments to the documents.
+- **[GitHub Issues](https://github.com/Straightpool/cardano-minpoolmargin-proposal/issues):** Questions, constructive criticism, alternative interpretations and additional evidence.
+- **[Pull Requests](https://github.com/Straightpool/cardano-minpoolmargin-proposal/pulls):** Specific corrections, suggested wording changes and evidence-supported amendments to the documents.
 
 This approach enables structured discussion, transparent change tracking and precise references to individual sections, ensuring that community feedback can be systematically evaluated and incorporated where appropriate.
+
+## Community discussions
+
+The proposal was published off-chain on 17 December 2026, with accompanying community discussions on:
+
+- **DRepTalk** — Full governance proposal and discussion. (TODO: Add publication link)
+- **Cardano Forum** — Management summary and community discussion. (TODO: Add publication link)
+- **X** — Public announcement and discussion. (TODO: Add publication link)
+
+While GitHub is the preferred channel for structured feedback and proposed amendments, contributions and discussions on these platforms are equally welcome.
 
 ## Author
 
