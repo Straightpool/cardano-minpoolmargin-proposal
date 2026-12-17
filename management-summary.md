@@ -16,7 +16,10 @@ Among 61 single-pool survey respondents, the reported median monthly cost is \$2
 
 As Figure 1 illustrates, applying explicit administration and labor allowances raises the modeled medians to \$415–686, depending on assumptions. The documented STR8 operating model illustrates the distinction between \$744 in recurring cash expenditure and \$959 in assessed economic costs, including imputed labor.
 
-![][image1]*Figure 1\. Author’s analysis of the Cardano Foundation’s 2026 SPO infrastructure and cost survey.*
+![][image1]
+<p align="center">
+  <em><strong>Figure 1.</strong> Author’s analysis of the Cardano Foundation’s 2026 SPO infrastructure and cost survey.</em>
+</p>
 
 ### Why 7%?
 
