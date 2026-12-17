@@ -43,7 +43,7 @@ This approach enables structured discussion, transparent change tracking and pre
 
 The proposal was published off-chain on 17 December 2026, with accompanying community discussions on:
 
-- **DRepTalk** — Full governance proposal and discussion. (TODO: Add publication link)
+- **[DRepTalk](https://dreptalk.com/t/set-minpoolcost-to-0-and-minpoolmargin-to-7-0-6coz8a/)** — Full governance proposal and discussion. (TODO: Add publication link)
 - **Cardano Forum** — Management summary and community discussion. (TODO: Add publication link)
 - **X** — Public announcement and discussion. (TODO: Add publication link)
 
