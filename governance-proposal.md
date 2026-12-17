@@ -291,9 +291,7 @@ Figure 1 brings these findings together, illustrating how alternative treatments
 
 **Method.** Retain all 61 single-pool observations. Apply monthly administration allowances of \$0, \$150 (illustrative lean model) or \$321 (reference model \[29\]) to respondents reporting zero Q8b costs. Imputed labor of \$215/month \[4\] is applied either to the zero-Q8b group alone or to both groups, with possible double-counting in the positive-Q8b group. Section 5.3 evaluates the resulting cost sensitivities and coverage.
 
-**Independent reproducibility.** The cumulative cost distributions published with the survey \[44\] enable exact reconstruction of the reported cost frequencies for both Q8b groups. All survey-derived medians, quartiles and coverage counts in Section 5.3 are independently reproducible using the stated cost assumptions and inclusive linear interpolation for quartiles.
-
-The scenarios illustrate the economic implications of different cost-accounting practices rather than estimate unreported expenditure.
+**Data provenance and verification**. The author contributed to the survey's statistical analysis and visualization. Calculations use the exact underlying cost observations. The published Chart 4B \[44\] allows independent graphical plausibility checks, but not exact numerical reproduction. Quartiles use inclusive linear interpolation.
 
 **Reconciliation of reported and economic costs.** The author deliberately reported only actual infrastructure and administrative expenditure to improve comparability across survey responses. Combining administration and labor in a single survey question limits comparability, as operators differ substantially in time commitment, technical expertise and valuation of their own time. Future surveys should therefore capture all three economic cost components separately.
 
@@ -456,7 +454,7 @@ At \~75% saturation, 5% covers all modeled medians and upper quartiles, although
 
 ### Distribution-level coverage across margins of 4–10%
 
-Median comparisons conceal the number of profiles between fee-income thresholds. The following counts cost profiles whose monthly costs do not exceed fees at each common reward benchmark, using the same 61 cost observations and Figure 1 adjustments. For any fee-income threshold, subtract the applicable allowance from that threshold in each reporting group, look up the cumulative counts at or below the resulting amounts in survey Chart 4B, and add the two counts (zero below the lowest observed cost).
+Median comparisons conceal the distribution of cost profiles across fee-income thresholds. The following tables count cost profiles whose monthly costs do not exceed operator fee income at each reward benchmark, using the same 61 cost observations and Figure 1 adjustments.
 
 **\~50% saturation reward observation**
 
@@ -829,7 +827,7 @@ The proposed parameter combination satisfies MPM-04:
 
 The proposed values satisfy the individual bounds (MPM-01 and MPM-02: 0–50%; MPC-01 and MPC-02: 0–500 ADA). Under the draft guardrails, zero `minPoolCost` permits `minPoolMargin` of 4–50%; 7% is three percentage points above the safety minimum, independently justified by Section 6\.
 
-MPM-05 recommends at least 18 epochs (90 days) of advance notice for a margin increase with an assessment of pool and delegator rewards. This proposal supplies that analysis and was published off-chain on GitHub, with discussions on the Cardano Forum, DRepTalk and X, on *December XX, 2026 TODO*. On-chain submission will be no earlier than 18 epochs after publication and will observe applicable `minPoolCost` notice requirements. MPM-06 prohibits changes to `minPoolMargin` more than once in any 36 epochs (\~six months); this action establishes its first positive value.
+MPM-05 recommends at least 18 epochs (90 days) of advance notice for a margin increase with an assessment of pool and delegator rewards. This proposal supplies that analysis and was published off-chain on GitHub, with discussions on the Cardano Forum, DRepTalk and X, on December 17th, 2026\. On-chain submission will be no earlier than 18 epochs after publication and will observe applicable `minPoolCost` notice requirements. MPM-06 prohibits changes to `minPoolMargin` more than once in any 36 epochs (\~six months); this action establishes its first positive value.
 
 ## 7.3 Ledger behavior and transparency
 
@@ -971,7 +969,7 @@ In developing this proposal, I collaborated with OpenAI's ChatGPT and xAI's Grok
 
 \[43\] Cardano Foundation, [Infrastructure Survey 2024](https://cardanofoundation.org/blog/infrastructure-survey-2024) (17 April 2024).
 
-\[44\] Cardano Foundation, *2026 SPO mainnet infrastructure and cost survey TODO link*
+\[44\] Cardano Foundation, [Cardano Infrastructure Survey 2026](https://cardanofoundation.org/blog/infrastructure-survey-2026)
 
 \[45\] Blockfrost, [Stake Pool Epoch History API](https://docs.blockfrost.io/), `GET /pools/{pool_id}/history`, epochs 650–667:
 
