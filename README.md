@@ -43,9 +43,9 @@ This approach enables structured discussion, transparent change tracking and pre
 
 The proposal was published off-chain on 17 December 2026, with accompanying community discussions on:
 
-- **[DRepTalk](https://dreptalk.com/t/set-minpoolcost-to-0-and-minpoolmargin-to-7-0-6coz8a/)** — Full governance proposal and discussion. (TODO: Add publication link)
-- **[Cardano Forum](https://forum.cardano.org/t/pcp-set-minpoolcost-to-0-and-minpoolmargin-to-7-0/158991)** — Management summary and community discussion. (TODO: Add publication link)
-- **[X](https://x.com/Straightpool4/status/2133628852937048557)** — Public announcement and discussion. (TODO: Add publication link)
+- **[DRepTalk](https://dreptalk.com/t/set-minpoolcost-to-0-and-minpoolmargin-to-7-0-6coz8a/)** — Full governance proposal and discussion.
+- **[Cardano Forum](https://forum.cardano.org/t/pcp-set-minpoolcost-to-0-and-minpoolmargin-to-7-0/158991)** — Management summary and community discussion.
+- **[X](https://x.com/Straightpool4/status/2133628852937048557)** — Public announcement and discussion.
 
 While GitHub is the preferred channel for structured feedback and proposed amendments, contributions and discussions on these platforms are equally welcome.
 
