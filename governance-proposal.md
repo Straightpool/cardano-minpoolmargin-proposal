@@ -288,6 +288,9 @@ The \$959 assessment excludes hardware replacement reserves, major upgrades, ext
 Figure 1 brings these findings together, illustrating how alternative treatments of business administration and operator labor affect reported single-pool operating costs.
 
 ![][image1]
+<p align="center">
+  <em><strong>Figure 1.</strong> Author’s analysis of the Cardano Foundation’s 2026 SPO infrastructure and cost survey.</em>
+</p>
 
 **Method.** Retain all 61 single-pool observations. Apply monthly administration allowances of \$0, \$150 (illustrative lean model) or \$321 (reference model \[29\]) to respondents reporting zero Q8b costs. Imputed labor of \$215/month \[4\] is applied either to the zero-Q8b group alone or to both groups, with possible double-counting in the positive-Q8b group. Section 5.3 evaluates the resulting cost sensitivities and coverage.
 
